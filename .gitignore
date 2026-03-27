@@ -1,0 +1,26 @@
+# Video files (too large for git)
+*.mp4
+*.mov
+*.avi
+*.mkv
+
+# Observation outputs (generated per-run)
+observations/
+
+# Consolidated and analysis outputs (generated per-run)
+vitaly_*.md
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+.env
+
+# Logs
+*.log
+
+# IDE
+.cursor/
+.vscode/
